@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "NominaAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\NominaWinForms\\NominaWinForms.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
